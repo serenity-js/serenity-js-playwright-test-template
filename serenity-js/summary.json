@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-11-25T23:49:32.479Z",
+  "generated": "2026-12-01T12:01:29.961Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "fe91e7d98bddbf650779b852c11733c4c17307a4",
+    "commit": "cc9c70d8c04f9f4931c430ad094f9ff16280ed53",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/45724056880"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/46641783921"
   },
   "latestRun": {
-    "timestamp": "2026-11-25T23:48:59.624Z",
-    "label": "2719",
+    "timestamp": "2026-12-01T12:00:57.332Z",
+    "label": "2728",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 32724
+    "duration": 32466
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1977
+      "duration": 2460
     },
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1585
+      "duration": 1559
     },
     {
       "name": "Todo List App supports multiple actors using separate browsers",
       "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1520
-    },
-    {
-      "name": "Todo List App supports multiple actors using separate browsers",
-      "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1307
+      "duration": 1511
     },
     {
       "name": "New Todo should allow me to add todo items",
       "source": "vanilla_playwright_test.spec.ts:16",
-      "duration": 1210
+      "duration": 1382
+    },
+    {
+      "name": "Todo List App should allow me to add todo items",
+      "source": "recording_items.spec.ts:36",
+      "duration": 1234
     }
   ]
 }
