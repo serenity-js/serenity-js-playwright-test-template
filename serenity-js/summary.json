@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-01T12:01:29.961Z",
+  "generated": "2026-12-02T04:01:10.808Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "cc9c70d8c04f9f4931c430ad094f9ff16280ed53",
+    "commit": "7c7f4d5c7a9503bff523aa23e4b9d5f2d1773c4b",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/46641783921"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/46806558686"
   },
   "latestRun": {
-    "timestamp": "2026-12-01T12:00:57.332Z",
-    "label": "2728",
+    "timestamp": "2026-12-02T04:00:37.437Z",
+    "label": "2732",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 32466
+    "duration": 33208
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 2460
-    },
-    {
-      "name": "Todo List App should allow me to share notes across actors and browsers",
-      "source": "using_notes.spec.ts:44",
-      "duration": 1559
-    },
-    {
-      "name": "Todo List App supports multiple actors using separate browsers",
-      "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1511
+      "duration": 2047
     },
     {
       "name": "New Todo should allow me to add todo items",
       "source": "vanilla_playwright_test.spec.ts:16",
-      "duration": 1382
+      "duration": 1639
     },
     {
-      "name": "Todo List App should allow me to add todo items",
-      "source": "recording_items.spec.ts:36",
-      "duration": 1234
+      "name": "Todo List App supports multiple actors using separate browsers",
+      "source": "multi-actor_scenarios.spec.ts:37",
+      "duration": 1616
+    },
+    {
+      "name": "Todo List App should allow me to share notes across actors and browsers",
+      "source": "using_notes.spec.ts:44",
+      "duration": 1571
+    },
+    {
+      "name": "Todo List App should show #main and #footer sections only when list contains items",
+      "source": "recording_items.spec.ts:81",
+      "duration": 1277
     }
   ]
 }
