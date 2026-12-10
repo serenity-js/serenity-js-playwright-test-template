@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-08T04:38:52.960Z",
+  "generated": "2026-12-10T04:59:20.946Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "b422a07376e4db13fd07a60332a037a1faf2ef00",
+    "commit": "ebdea41edfa4be533f1329e183ad0d8b13c52c06",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/47987931821"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/48475830232"
   },
   "latestRun": {
-    "timestamp": "2026-12-08T04:38:22.029Z",
-    "label": "2740",
+    "timestamp": "2026-12-10T04:58:37.508Z",
+    "label": "2748",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 30773
+    "duration": 43212
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 2214
+      "duration": 2872
     },
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1516
-    },
-    {
-      "name": "Todo List App supports multiple actors using separate browsers",
-      "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1358
-    },
-    {
-      "name": "New Todo should allow me to add todo items",
-      "source": "vanilla_playwright_test.spec.ts:16",
-      "duration": 1306
+      "duration": 2121
     },
     {
       "name": "Todo List App should allow me to add todo items",
       "source": "recording_items.spec.ts:36",
-      "duration": 1138
+      "duration": 2087
+    },
+    {
+      "name": "Todo List App supports multiple actors using separate browsers",
+      "source": "multi-actor_scenarios.spec.ts:37",
+      "duration": 1989
+    },
+    {
+      "name": "New Todo should allow me to add todo items",
+      "source": "vanilla_playwright_test.spec.ts:16",
+      "duration": 1855
     }
   ]
 }
