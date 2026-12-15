@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-11T03:38:25.572Z",
+  "generated": "2026-12-15T10:51:54.357Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "d0531032207c2d69880bf2ced96ff8116f0a2708",
+    "commit": "ab957514b23888900bdc17797d2b17dbba275153",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/48707114181"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/49522802829"
   },
   "latestRun": {
-    "timestamp": "2026-12-11T03:37:58.250Z",
-    "label": "2753",
+    "timestamp": "2026-12-15T10:51:26.643Z",
+    "label": "2762",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 27186
+    "duration": 27566
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1762
-    },
-    {
-      "name": "Todo List App should allow me to share notes across actors and browsers",
-      "source": "using_notes.spec.ts:44",
-      "duration": 1418
+      "duration": 1806
     },
     {
       "name": "Todo List App supports multiple actors using separate browsers",
       "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1261
+      "duration": 1382
+    },
+    {
+      "name": "Todo List App should allow me to share notes across actors and browsers",
+      "source": "using_notes.spec.ts:44",
+      "duration": 1345
     },
     {
       "name": "New Todo should allow me to add todo items",
       "source": "vanilla_playwright_test.spec.ts:16",
-      "duration": 1179
+      "duration": 1236
     },
     {
-      "name": "Todo List App should allow me to add todo items",
-      "source": "recording_items.spec.ts:36",
-      "duration": 1059
+      "name": "Todo List App should show #main and #footer sections only when list contains items",
+      "source": "recording_items.spec.ts:81",
+      "duration": 1076
     }
   ]
 }
