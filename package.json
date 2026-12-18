@@ -30,15 +30,15 @@
     "node": "^20 || ^22 || ^24"
   },
   "dependencies": {
-    "@playwright/test": "1.65.2",
-    "@serenity-js/assertions": "^3.49.1",
-    "@serenity-js/console-reporter": "^3.49.1",
-    "@serenity-js/core": "^3.49.1",
-    "@serenity-js/playwright": "^3.49.1",
-    "@serenity-js/playwright-test": "^3.49.1",
-    "@serenity-js/rest": "^3.49.1",
-    "@serenity-js/html-reporter": "^3.49.1",
-    "@serenity-js/web": "^3.49.1"
+    "@playwright/test": "1.66.1",
+    "@serenity-js/assertions": "^3.49.2",
+    "@serenity-js/console-reporter": "^3.49.2",
+    "@serenity-js/core": "^3.49.2",
+    "@serenity-js/playwright": "^3.49.2",
+    "@serenity-js/playwright-test": "^3.49.2",
+    "@serenity-js/rest": "^3.49.2",
+    "@serenity-js/html-reporter": "^3.49.2",
+    "@serenity-js/web": "^3.49.2"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
