@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-22T04:58:02.232Z",
+  "generated": "2026-12-22T05:00:28.189Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "c2b61672c7b250f3d6dae293daeeb0cb3516ab41",
+    "commit": "5c81220fdd768faf5a41e84fced464f84b41bf9b",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/50976345581"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/50976726188"
   },
   "latestRun": {
-    "timestamp": "2026-12-22T04:57:28.654Z",
-    "label": "2777",
+    "timestamp": "2026-12-22T04:59:55.716Z",
+    "label": "2781",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 33396
+    "duration": 32284
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 2130
+      "duration": 2028
+    },
+    {
+      "name": "New Todo should allow me to add todo items",
+      "source": "vanilla_playwright_test.spec.ts:16",
+      "duration": 1568
     },
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1604
+      "duration": 1546
+    },
+    {
+      "name": "GitHub Pages should check the state of the system before interacting with the UI",
+      "source": "blended_testing.spec.ts:29",
+      "duration": 1399
     },
     {
       "name": "Todo List App supports multiple actors using separate browsers",
       "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1431
-    },
-    {
-      "name": "Todo List App supports multiple actors using separate browsers",
-      "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1431
-    },
-    {
-      "name": "Todo List App should allow me to add todo items",
-      "source": "recording_items.spec.ts:36",
-      "duration": 1425
+      "duration": 1360
     }
   ]
 }
