@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-21T03:47:52.384Z",
+  "generated": "2026-12-22T04:58:02.232Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "2d33518310217ac423e772abc7b2b63b3d1a9c6d",
+    "commit": "c2b61672c7b250f3d6dae293daeeb0cb3516ab41",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/50723425331"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/50976345581"
   },
   "latestRun": {
-    "timestamp": "2026-12-21T03:47:19.627Z",
-    "label": "2773",
+    "timestamp": "2026-12-22T04:57:28.654Z",
+    "label": "2777",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 32573
+    "duration": 33396
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1955
-    },
-    {
-      "name": "New Todo should allow me to add todo items",
-      "source": "vanilla_playwright_test.spec.ts:16",
-      "duration": 1705
+      "duration": 2130
     },
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1574
+      "duration": 1604
     },
     {
       "name": "Todo List App supports multiple actors using separate browsers",
       "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1448
+      "duration": 1431
+    },
+    {
+      "name": "Todo List App supports multiple actors using separate browsers",
+      "source": "multi-actor_scenarios.spec.ts:37",
+      "duration": 1431
     },
     {
       "name": "Todo List App should allow me to add todo items",
       "source": "recording_items.spec.ts:36",
-      "duration": 1303
+      "duration": 1425
     }
   ]
 }
