@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-31T18:38:27.268Z",
+  "generated": "2026-12-31T18:38:36.576Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "4999d3af09644f413d0495fe8dfece49b2953e0b",
+    "commit": "423deafb2cad55d0773f34facfb713834b24421e",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/53018257904"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/53018288265"
   },
   "latestRun": {
-    "timestamp": "2026-12-31T18:37:56.780Z",
-    "label": "2794",
+    "timestamp": "2026-12-31T18:38:09.408Z",
+    "label": "2795",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 30271
+    "duration": 27028
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1901
+      "duration": 1704
     },
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1628
+      "duration": 1299
     },
     {
       "name": "Todo List App supports multiple actors using separate browsers",
       "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1434
+      "duration": 1239
     },
     {
       "name": "New Todo should allow me to add todo items",
       "source": "vanilla_playwright_test.spec.ts:16",
-      "duration": 1296
+      "duration": 1145
     },
     {
-      "name": "Todo List App should allow me to add todo items",
-      "source": "recording_items.spec.ts:36",
-      "duration": 1267
+      "name": "Todo List App should show #main and #footer sections only when list contains items",
+      "source": "recording_items.spec.ts:81",
+      "duration": 1069
     }
   ]
 }
