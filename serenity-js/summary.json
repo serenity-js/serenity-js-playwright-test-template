@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-29T09:30:20.250Z",
+  "generated": "2026-12-31T18:38:27.268Z",
   "title": "serenity-js-playwright-test-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "2a8b9c09ae9d9cb64fd8660cd14b7fdf0e1f91b1",
+    "commit": "4999d3af09644f413d0495fe8dfece49b2953e0b",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/52491263651"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-test-template/actions/runs/53018257904"
   },
   "latestRun": {
-    "timestamp": "2026-12-29T09:29:42.856Z",
-    "label": "2789",
+    "timestamp": "2026-12-31T18:37:56.780Z",
+    "label": "2794",
     "totals": {
       "passed": 36,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 37198
+    "duration": 30271
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,27 +40,27 @@
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 2434
+      "duration": 1901
     },
     {
       "name": "Todo List App should allow me to share notes across actors and browsers",
       "source": "using_notes.spec.ts:44",
-      "duration": 1877
+      "duration": 1628
     },
     {
       "name": "Todo List App supports multiple actors using separate browsers",
       "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1678
+      "duration": 1434
     },
     {
       "name": "New Todo should allow me to add todo items",
       "source": "vanilla_playwright_test.spec.ts:16",
-      "duration": 1599
+      "duration": 1296
     },
     {
-      "name": "Todo List App supports multiple actors using separate browsers",
-      "source": "multi-actor_scenarios.spec.ts:37",
-      "duration": 1442
+      "name": "Todo List App should allow me to add todo items",
+      "source": "recording_items.spec.ts:36",
+      "duration": 1267
     }
   ]
 }
